@@ -1,3 +1,5 @@
 /build
 /_unused
 main.hl
+/obj
+/output

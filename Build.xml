@@ -1,0 +1,20 @@
+<xml>
+	<files id="luajit">
+		<compilerflag value="-I${HASHLINK}/include" />
+		<compilerflag value="-I${this_dir}/src/luajit/lib/include" />
+        <file name="${this_dir}/src/luajit/fuckyou.cpp" />
+	</files>
+
+	<target id="default" output="luajit" toolid="dll" tool="linker">
+		<files id="luajit" />
+
+		<section if="windows">
+			<lib name="${HASHLINK}/libhl.lib" />
+			<lib name="${this_dir}/src/luajit/lib/lib/Windows/lua51.lib" />
+		</section>
+
+		<outdir name="output" />
+
+		<ext value=".hdll" />
+	</target>
+</xml>
