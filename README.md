@@ -21,6 +21,7 @@ Run `build-hxcpp.cmd` to compile the HDLL, then run `haxe build.hxml` and `hl ma
 
 ## Credits
 ADA_Funni - Programmed the library
+
 Freebuff (AI) - Wrote down the externs for me.
 
 Special thanks to MAJigsaw77 for providing the .lib files I used to bind LuaJIT to the .DLL!
