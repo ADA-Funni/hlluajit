@@ -4,7 +4,7 @@
 > 
 > AI wrote the bindings and externs, but the tests, setup and documentation were me.
 > 
-> If you have reservations about high AI usage, please either **contribute to the `main` branch instead, or do not use this library**.
+> If you have reservations about high AI usage, please either **contribute to the `legacy` branch instead, or do not use this library**.
 > 
 > I wrote this warning because I figured I should be honest about the tools I used here, and I am definitely expecting to lose friends or fans over this.
 > 
