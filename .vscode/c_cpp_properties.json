@@ -3,8 +3,10 @@
         {
             "name": "Win32",
             "includePath": [
+                // Tells my VSCode extension to include HashLink.
+                // Do not touch!
                 "${workspaceFolder}/**",
-                "C:\\HaxeToolkit\\hl\\include"
+                "${HASHLINK}\\include"
             ],
             "defines": [
                 "_DEBUG",

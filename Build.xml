@@ -2,7 +2,7 @@
 	<files id="luajit">
 		<compilerflag value="-I${HASHLINK}/include" />
 		<compilerflag value="-I${this_dir}/src/luajit/lib/include" />
-        <file name="${this_dir}/src/luajit/fuckyou.cpp" />
+        <file name="${this_dir}/src/luajit/luajit.cpp" />
 	</files>
 
 	<target id="default" output="luajit" toolid="dll" tool="linker">
