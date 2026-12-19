@@ -1,7 +1,5 @@
 -cp src
 -cp test
 
--lib hlsetup
-
 -main Main
 -hl main.hl
