@@ -5,7 +5,7 @@ class Run {
         Sys.args().pop();
 
         #if hlsetup
-        hl.setup.HLSetup.setHaxelib('hlluajit', () -> {
+        hlsetup.HLSetup.setHaxelib('hlluajit', () -> {
         #end
             if (Sys.args()[0] == 'setup-hl')
                 Sys.command('build-hxcpp.cmd');
