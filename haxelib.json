@@ -1,6 +1,6 @@
 {
     "name": "hlluajit",
-    "releasenote": "",
+    "releasenote": "Initial version",
     "contributors": ["ADA_Funni"],
     "version": "1.0.0",
     "license": "MIT"
